@@ -1,0 +1,389 @@
+/* Children's Fashion Page Styling - Playful theme variation */
+
+/* Hero Section for Children's Page */
+.children-hero {
+    background: linear-gradient(135deg, #fff7e6 0%, #f8f9fa 100%);
+    padding: 8rem 0 4rem;
+    margin-top: 76px;
+    position: relative;
+}
+
+.children-hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url('data:image/svg+xml,<svg width="60" height="60" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg"><g fill="none" fill-rule="evenodd"><g fill="%23e74c3c" fill-opacity="0.05"><circle cx="30" cy="30" r="3"/><circle cx="10" cy="10" r="2"/><circle cx="50" cy="50" r="2"/></g></svg>');
+    opacity: 0.3;
+}
+
+.children-hero h1 {
+    font-size: 3rem;
+    font-weight: 800;
+    color: #2c3e50;
+    margin-bottom: 1rem;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+
+.children-hero p {
+    font-size: 1.2rem;
+    color: #6c757d;
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+}
+
+/* Section styling for children's page */
+.feature-products {
+    background-color: #f8f9fa;
+    padding: 5rem 0;
+    margin-top: 0;
+}
+
+.section-header {
+    margin-bottom: 3rem;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #2c3e50;
+    margin-bottom: 1rem;
+    position: relative;
+    display: inline-block;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 3px;
+    background: linear-gradient(90deg, #e74c3c, #f39c12);
+}
+
+.section-subtitle {
+    color: #6c757d;
+    font-size: 1.1rem;
+}
+
+/* Product Card Styling - Playful for children */
+.product-card {
+    background: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+    margin-bottom: 30px;
+    position: relative;
+    border: 2px solid transparent;
+}
+
+.product-card::before {
+    content: '';
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    right: -2px;
+    bottom: -2px;
+    background: linear-gradient(45deg, #e74c3c, #f39c12, #3498db, #9b59b6);
+    border-radius: 22px;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    z-index: -1;
+}
+
+.product-card:hover::before {
+    opacity: 1;
+}
+
+.product-card:hover {
+    transform: translateY(-10px) rotate(1deg);
+    box-shadow: 0 8px 25px rgba(231, 76, 60, 0.2);
+}
+
+.product-image {
+    position: relative;
+    overflow: hidden;
+    padding-top: 100%; /* 1:1 Aspect Ratio */
+}
+
+.product-image img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.1) rotate(-1deg);
+}
+
+.product-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, rgba(231, 76, 60, 0.1), rgba(52, 152, 219, 0.1));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: all 0.3s ease;
+}
+
+.product-card:hover .product-overlay {
+    opacity: 1;
+}
+
+.product-actions {
+    display: flex;
+    gap: 15px;
+    transform: translateY(30px) scale(0.8);
+    transition: all 0.3s ease;
+}
+
+.product-card:hover .product-actions {
+    transform: translateY(0) scale(1);
+}
+
+.action-btn {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background: #fff;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    font-size: 1.1rem;
+}
+
+.action-btn:nth-child(1):hover {
+    background: #e74c3c;
+    color: #fff;
+    transform: translateY(-5px) scale(1.1);
+}
+
+.action-btn:nth-child(2):hover {
+    background: #f39c12;
+    color: #fff;
+    transform: translateY(-5px) scale(1.1);
+}
+
+.action-btn:nth-child(3):hover {
+    background: #3498db;
+    color: #fff;
+    transform: translateY(-5px) scale(1.1);
+}
+
+.product-info {
+    padding: 1.5rem;
+    background: linear-gradient(135deg, #fff 0%, #fafafa 100%);
+}
+
+.product-category {
+    color: #e74c3c;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 0.5rem;
+    display: block;
+    font-weight: 600;
+}
+
+.product-title {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+    line-height: 1.4;
+}
+
+.product-price {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 0.5rem;
+}
+
+.current-price {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #e74c3c;
+}
+
+.old-price {
+    font-size: 1rem;
+    color: #6c757d;
+    text-decoration: line-through;
+}
+
+.product-rating {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.product-rating i {
+    color: #ffc107;
+    font-size: 0.9rem;
+}
+
+.product-rating span {
+    color: #6c757d;
+    font-size: 0.9rem;
+}
+
+/* Age filter specific to children's section */
+.age-filter-section {
+    background: linear-gradient(135deg, #fff 0%, #f8f9fa 100%);
+    padding: 2rem 0;
+    border-bottom: 1px solid rgba(0,0,0,0.1);
+}
+
+.age-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.age-tab {
+    padding: 0.75rem 1.5rem;
+    background: #fff;
+    border: 2px solid #e74c3c;
+    border-radius: 25px;
+    color: #e74c3c;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.age-tab:hover,
+.age-tab.active {
+    background: #e74c3c;
+    color: #fff;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 15px rgba(231, 76, 60, 0.3);
+}
+
+/* Fun elements for children's page */
+.fun-elements {
+    position: relative;
+    overflow: hidden;
+}
+
+.fun-elements::before {
+    content: '🎈';
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    font-size: 2rem;
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+}
+
+/* Responsive Adjustments */
+@media (max-width: 991.98px) {
+    .children-hero h1 {
+        font-size: 2.5rem;
+    }
+    
+    .section-title {
+        font-size: 2.2rem;
+    }
+    
+    .product-card {
+        margin-bottom: 25px;
+    }
+    
+    .age-tabs {
+        gap: 0.5rem;
+    }
+    
+    .age-tab {
+        padding: 0.5rem 1rem;
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .children-hero {
+        padding: 6rem 0 3rem;
+    }
+    
+    .children-hero h1 {
+        font-size: 2rem;
+    }
+    
+    .feature-products {
+        padding: 3rem 0;
+    }
+
+    .section-title {
+        font-size: 2rem;
+    }
+
+    .section-subtitle {
+        font-size: 1rem;
+    }
+
+    .product-info {
+        padding: 1.2rem;
+    }
+
+    .product-title {
+        font-size: 1.1rem;
+    }
+
+    .current-price {
+        font-size: 1.2rem;
+    }
+    
+    .age-filter-section {
+        padding: 1.5rem 0;
+    }
+    
+    .action-btn {
+        width: 40px;
+        height: 40px;
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .children-hero h1 {
+        font-size: 1.8rem;
+    }
+    
+    .age-tabs {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .age-tab {
+        width: 80%;
+        text-align: center;
+    }
+}

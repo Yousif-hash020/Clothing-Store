@@ -1,0 +1,69 @@
+/* Signup Specific Styles - Extends login.css */
+
+/* Make signup form wider */
+.auth-section .col-lg-5 .auth-card {
+    width: 100%;
+    max-width: 550px;
+}
+
+/* Row spacing for name fields */
+.auth-form .row {
+    margin-bottom: 0;
+}
+
+.auth-form .row .form-group {
+    margin-bottom: 20px;
+}
+
+/* Terms and conditions styling */
+.form-check-label a {
+    color: #e74c3c;
+    text-decoration: none;
+}
+
+.form-check-label a:hover {
+    text-decoration: underline;
+}
+
+/* Password strength indicator */
+.password-strength {
+    margin-top: 5px;
+    font-size: 0.8rem;
+}
+
+.password-strength.weak {
+    color: #dc3545;
+}
+
+.password-strength.medium {
+    color: #ffc107;
+}
+
+.password-strength.strong {
+    color: #28a745;
+}
+
+/* Input focus enhancements for signup */
+.auth-form .form-control:focus {
+    border-color: #e74c3c;
+    box-shadow: 0 0 0 0.2rem rgba(231, 76, 60, 0.25);
+    transform: translateY(-1px);
+}
+
+/* Enhanced button for signup */
+.auth-form .btn-primary {
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Responsive adjustments for signup */
+@media (max-width: 767.98px) {
+    .auth-form .row .col-md-6 {
+        margin-bottom: 0;
+    }
+    
+    .auth-form .row .form-group {
+        margin-bottom: 15px;
+    }
+}
